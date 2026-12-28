@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-12-28T01:14:01.917776+00:00",
+  "tc_rag_27": {
+    "chains": [
+      "TC-RAG-13",
+      "TC-RAG-14",
+      "TC-RAG-15"
+    ],
+    "modes": [
+      "naive",
+      "local",
+      "hybrid"
+    ],
+    "per_mode": {
+      "naive": {
+        "mean_car": 1.0,
+        "mean_fahr": 1.0,
+        "mean_ctx_latency_ms": 808.53,
+        "mean_answer_latency_ms": 3553.32,
+        "mean_latency_ms": 3553.32,
+        "samples": 3
+      },
+      "local": {
+        "mean_car": 1.0,
+        "mean_fahr": 1.0,
+        "mean_ctx_latency_ms": 1638.67,
+        "mean_answer_latency_ms": 4374.29,
+        "mean_latency_ms": 4374.29,
+        "samples": 3
+      },
+      "hybrid": {
+        "mean_car": 1.0,
+        "mean_fahr": 1.0,
+        "mean_ctx_latency_ms": 2499.6,
+        "mean_answer_latency_ms": 6427.03,
+        "mean_latency_ms": 6427.03,
+        "samples": 3
+      }
+    },
+    "rows": [
+      {
+        "mode": "naive",
+        "tc_id": "TC-RAG-13",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 1614.05,
+        "answer_latency_ms": 3745.14,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "naive",
+        "tc_id": "TC-RAG-14",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 409.07,
+        "answer_latency_ms": 3738.19,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "naive",
+        "tc_id": "TC-RAG-15",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 402.47,
+        "answer_latency_ms": 3176.62,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "local",
+        "tc_id": "TC-RAG-13",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 1270.94,
+        "answer_latency_ms": 5264.28,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "local",
+        "tc_id": "TC-RAG-14",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 1413.56,
+        "answer_latency_ms": 3175.43,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "local",
+        "tc_id": "TC-RAG-15",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 2231.52,
+        "answer_latency_ms": 4683.16,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "hybrid",
+        "tc_id": "TC-RAG-13",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 3498.62,
+        "answer_latency_ms": 7070.62,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "hybrid",
+        "tc_id": "TC-RAG-14",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 947.84,
+        "answer_latency_ms": 5273.67,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      },
+      {
+        "mode": "hybrid",
+        "tc_id": "TC-RAG-15",
+        "car": 1.0,
+        "fahr": 1.0,
+        "ctx_latency_ms": 3052.33,
+        "answer_latency_ms": 6936.8,
+        "missing_anchors": [],
+        "missing_facts": [],
+        "defect_category": null
+      }
+    ],
+    "http_errors": []
+  },
+  "tc_rag_28": {
+    "probe_tc_id": "TC-RAG-13",
+    "runs_per_mode": 3,
+    "modes": [
+      "naive",
+      "local",
+      "global",
+      "hybrid"
+    ],
+    "slo_thresholds_ms": {
+      "naive_p95_ms": 10000.0,
+      "hybrid_p95_ms": 25000.0
+    },
+    "slo_violations": [],
+    "http_errors": [],
+    "per_mode": {
+      "naive": {
+        "runs": 3,
+        "min_ms": 3229.62,
+        "max_ms": 3985.4,
+        "p50_ms": 3545.81,
+        "p95_ms": 3941.44
+      },
+      "local": {
+        "runs": 3,
+        "min_ms": 3240.88,
+        "max_ms": 5531.0,
+        "p50_ms": 4562.42,
+        "p95_ms": 5434.14
+      },
+      "global": {
+        "runs": 3,
+        "min_ms": 6276.16,
+        "max_ms": 15769.64,
+        "p50_ms": 7505.79,
+        "p95_ms": 14943.25
+      },
+      "hybrid": {
+        "runs": 3,
+        "min_ms": 5443.3,
+        "max_ms": 6855.52,
+        "p50_ms": 6679.58,
+        "p95_ms": 6837.93
+      }
+    },
+    "samples_ms": {
+      "naive": [
+        3545.81,
+        3985.4,
+        3229.62
+      ],
+      "local": [
+        3240.88,
+        4562.42,
+        5531.0
+      ],
+      "global": [
+        15769.64,
+        6276.16,
+        7505.79
+      ],
+      "hybrid": [
+        5443.3,
+        6679.58,
+        6855.52
+      ]
+    }
+  },
+  "mode_summary": {
+    "global": {
+      "runs": 3,
+      "min_ms": 6276.16,
+      "max_ms": 15769.64,
+      "p50_ms": 7505.79,
+      "p95_ms": 14943.25
+    },
+    "hybrid": {
+      "mean_car": 1.0,
+      "mean_fahr": 1.0,
+      "mean_ctx_latency_ms": 2499.6,
+      "mean_answer_latency_ms": 6427.03,
+      "mean_latency_ms": 6427.03,
+      "samples": 3,
+      "runs": 3,
+      "min_ms": 5443.3,
+      "max_ms": 6855.52,
+      "p50_ms": 6679.58,
+      "p95_ms": 6837.93
+    },
+    "local": {
+      "mean_car": 1.0,
+      "mean_fahr": 1.0,
+      "mean_ctx_latency_ms": 1638.67,
+      "mean_answer_latency_ms": 4374.29,
+      "mean_latency_ms": 4374.29,
+      "samples": 3,
+      "runs": 3,
+      "min_ms": 3240.88,
+      "max_ms": 5531.0,
+      "p50_ms": 4562.42,
+      "p95_ms": 5434.14
+    },
+    "naive": {
+      "mean_car": 1.0,
+      "mean_fahr": 1.0,
+      "mean_ctx_latency_ms": 808.53,
+      "mean_answer_latency_ms": 3553.32,
+      "mean_latency_ms": 3553.32,
+      "samples": 3,
+      "runs": 3,
+      "min_ms": 3229.62,
+      "max_ms": 3985.4,
+      "p50_ms": 3545.81,
+      "p95_ms": 3941.44
+    }
+  },
+  "tc_results": [
+    {
+      "tc_id": "TC-RAG-27",
+      "status": "Pass",
+      "defect_category": null,
+      "metrics": {
+        "naive": {
+          "mean_car": 1.0,
+          "mean_fahr": 1.0,
+          "mean_ctx_latency_ms": 808.53,
+          "mean_answer_latency_ms": 3553.32,
+          "mean_latency_ms": 3553.32,
+          "samples": 3
+        },
+        "local": {
+          "mean_car": 1.0,
+          "mean_fahr": 1.0,
+          "mean_ctx_latency_ms": 1638.67,
+          "mean_answer_latency_ms": 4374.29,
+          "mean_latency_ms": 4374.29,
+          "samples": 3
+        },
+        "hybrid": {
+          "mean_car": 1.0,
+          "mean_fahr": 1.0,
+          "mean_ctx_latency_ms": 2499.6,
+          "mean_answer_latency_ms": 6427.03,
+          "mean_latency_ms": 6427.03,
+          "samples": 3
+        }
+      },
+      "latency_ms": 4784.88,
+      "summary": "naive: CAR=1.00, FAHR=1.00, lat=3553.3ms | local: CAR=1.00, FAHR=1.00, lat=4374.3ms | hybrid: CAR=1.00, FAHR=1.00, lat=6427.0ms"
+    },
+    {
+      "tc_id": "TC-RAG-28",
+      "status": "Pass",
+      "defect_category": null,
+      "metrics": {
+        "naive": {
+          "runs": 3,
+          "min_ms": 3229.62,
+          "max_ms": 3985.4,
+          "p50_ms": 3545.81,
+          "p95_ms": 3941.44
+        },
+        "local": {
+          "runs": 3,
+          "min_ms": 3240.88,
+          "max_ms": 5531.0,
+          "p50_ms": 4562.42,
+          "p95_ms": 5434.14
+        },
+        "global": {
+          "runs": 3,
+          "min_ms": 6276.16,
+          "max_ms": 15769.64,
+          "p50_ms": 7505.79,
+          "p95_ms": 14943.25
+        },
+        "hybrid": {
+          "runs": 3,
+          "min_ms": 5443.3,
+          "max_ms": 6855.52,
+          "p50_ms": 6679.58,
+          "p95_ms": 6837.93
+        }
+      },
+      "latency_ms": 5573.4,
+      "summary": "naive: p50=3545.8ms, p95=3941.4ms | local: p50=4562.4ms, p95=5434.1ms | global: p50=7505.8ms, p95=14943.2ms | hybrid: p50=6679.6ms, p95=6837.9ms"
+    }
+  ]
+}

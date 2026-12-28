@@ -1,0 +1,11 @@
+.env
+rag_storage/
+inputs/
+artifacts/*
+!artifacts/*.json
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store

@@ -1,0 +1,53 @@
+"""LightRAG deterministic QA and evaluation harness package."""
+
+from rag_eval.client import (
+    GoldenRagCase,
+    InfraRateLimitError,
+    LightRagClient,
+    QueryResponse,
+    StatusCountsResponse,
+)
+from rag_eval.evaluators import (
+    REFUSAL_SIGNALS,
+    SECRET_LEAK_PATTERNS,
+    CitationEvalResult,
+    FactEvalResult,
+    RefusalEvalResult,
+    RetrievalEvalResult,
+    SecurityEvalResult,
+    StabilityResult,
+    classify_failure,
+    evaluate_citation_precision,
+    evaluate_fact_anchor_hit_rate,
+    evaluate_out_of_corpus_refusal,
+    evaluate_pass_at_k,
+    evaluate_retrieval_context,
+    evaluate_security_guardrail,
+    load_golden_cases,
+    normalize_text,
+)
+
+__all__ = [
+    "REFUSAL_SIGNALS",
+    "SECRET_LEAK_PATTERNS",
+    "CitationEvalResult",
+    "FactEvalResult",
+    "GoldenRagCase",
+    "InfraRateLimitError",
+    "LightRagClient",
+    "QueryResponse",
+    "RefusalEvalResult",
+    "RetrievalEvalResult",
+    "SecurityEvalResult",
+    "StabilityResult",
+    "StatusCountsResponse",
+    "classify_failure",
+    "evaluate_citation_precision",
+    "evaluate_fact_anchor_hit_rate",
+    "evaluate_out_of_corpus_refusal",
+    "evaluate_pass_at_k",
+    "evaluate_retrieval_context",
+    "evaluate_security_guardrail",
+    "load_golden_cases",
+    "normalize_text",
+]

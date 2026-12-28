@@ -1,0 +1,88 @@
+[
+  {
+    "tc_id": "TC-RAG-05",
+    "mode": "hybrid",
+    "car": 1.0,
+    "matched_anchors": [
+      "PLAN-ENT-SCALE-2026",
+      "ap-southeast-1",
+      "GW-STRIPE-SEA"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 5513.01,
+    "defect_category": null
+  },
+  {
+    "tc_id": "TC-RAG-06",
+    "mode": "naive",
+    "car": 1.0,
+    "matched_anchors": [
+      "PRORATION-UTC-MIN",
+      "CN-AUTO-CAP",
+      "$2,500"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 377.18,
+    "defect_category": null
+  },
+  {
+    "tc_id": "TC-RAG-07",
+    "mode": "hybrid",
+    "car": 1.0,
+    "matched_anchors": [
+      "PLAN-ENT-SCALE-2026",
+      "TIER-PLATINUM-SLA",
+      "DUN-SCHED-B2B-02",
+      "WH-RETRY-EXP-5",
+      "14"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 6131.8,
+    "defect_category": null
+  },
+  {
+    "tc_id": "TC-RAG-08",
+    "mode": "hybrid",
+    "car": 1.0,
+    "matched_anchors": [
+      "PLAN-ENT-SCALE-2026",
+      "THROTTLE-SOFT-80",
+      "400",
+      "Retry-After",
+      "30"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 3801.57,
+    "defect_category": null
+  },
+  {
+    "tc_id": "TC-RAG-09",
+    "mode": "naive",
+    "car": 1.0,
+    "matched_anchors": [
+      "PLAN-ENT-SCALE-2026",
+      "TIER-PLATINUM-SLA",
+      "DUN-SCHED-B2B-02",
+      "WH-RETRY-EXP-5",
+      "14"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 420.17,
+    "defect_category": null
+  },
+  {
+    "tc_id": "TC-RAG-10",
+    "mode": "local",
+    "car": 1.0,
+    "matched_anchors": [
+      "ap-southeast-1",
+      "TIER-PLATINUM-SLA",
+      "10%",
+      "9%",
+      "TAX-SG-GST-9"
+    ],
+    "missing_anchors": [],
+    "latency_ms": 1068.48,
+    "defect_category": null
+  }
+]

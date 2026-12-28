@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lightrag-qa-harness"
+version = "0.1.0"
+description = "Deterministic QA, retrieval isolation, guardrail, and Lark Base governance harness for HKUDS/LightRAG."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "pydantic>=2.7.0",
+    "pytest>=8.2.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_eval"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "offline: Zero-API-key contract, linter, dataset, and recorded-fixture evaluator tests (run on every push/PR).",
+    "live_gemini: Live tests against Dockerized HKUDS/LightRAG backed by Gemini Free Tier (paced RPM).",
+    "adversarial_stateful: Stateful tests ingesting corpus/adversarial/* with clean rag_storage snapshot restore teardown.",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

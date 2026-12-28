@@ -1,0 +1,24 @@
+services:
+  lightrag:
+    # Pin an explicit release tag or sha256 digest before production/CI sign-off
+    # (e.g., ghcr.io/hkuds/lightrag:v1.4.x or @sha256:...) instead of floating :latest.
+    image: ghcr.io/hkuds/lightrag:latest
+    container_name: lightrag-qa-sut
+    ports:
+      - "9621:9621"
+    env_file:
+      - .env
+    volumes:
+      - ./rag_storage:/app/data/rag_storage
+      - ./inputs:/app/data/inputs
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "python3 -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:9621/health', timeout=5)\"",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
